@@ -1,100 +1,49 @@
-<h1 align="center">Hi, I'm Ali Talha Çoban 👋</h1>
-<h3 align="center">Backend Developer | Java & Spring Boot | Microservices Enthusiast</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Ali Talha Çoban" width="100%">
+</picture>
 
-<p align="center">
-  I build backend systems, explore distributed architectures, and write about software engineering.
-</p>
+### Backend developer working with Java, Spring Boot and Kafka
 
-<p align="center">
-  <a href="https://github.com/carpodok">
-    <img src="https://komarev.com/ghpvc/?username=carpodok&label=Profile%20Views&color=0e75b6&style=flat" alt="carpodok" />
-  </a>
-  <a href="https://www.linkedin.com/in/alitalhacoban">
-    <img src="https://img.shields.io/badge/LinkedIn-Ali%20Talha%20%C3%87oban-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://medium.com/@alitalhacoban">
-    <img src="https://img.shields.io/badge/Medium-Blogging-12100E?logo=medium&logoColor=white" alt="Medium" />
-  </a>
-  <a href="mailto:cobanalitalha@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+I build event-driven microservices and write about how they work. Most recently I was a full stack developer on SGK KATİP, a national social security platform in Türkiye, working on its REST and gRPC services.
 
----
+**Open to backend roles** · [LinkedIn](https://www.linkedin.com/in/alitalhacoban) · [Medium](https://medium.com/@alitalhacoban) · [Email](mailto:cobanalitalha@gmail.com)
 
-## 🚀 About Me
+## Selected projects
 
-- 🎯 Backend Developer focused on **Java**, **Spring Boot**, and **microservices**
-- 🧩 Interested in **distributed systems**, **event-driven architecture**, and **clean backend design**
-- ✍️ I write technical contents on **Medium**
-- 🌱 Currently learning more about **CI/CD pipelines**, **Kafka**, **gRPC**, and **microservices architecture**
-- 💼 Open to backend development opportunities
+**[scalable-notification-system](https://github.com/alitalhacoban/scalable-notification-system)**<br>
+How do you push a notification to 1 million users without melting your servers? Kafka decoupling, idempotency, shared rate limiting, retries with a DLQ and delivery tracking.<br>
+`Java` `Spring Boot` `Kafka` `Redis` `PostgreSQL`
 
----
+**[spring-boot-password-reset](https://github.com/alitalhacoban/spring-boot-password-reset)**<br>
+A small, secure "forgot password" API: hashed single-use tokens, no user enumeration, rate limits per email and per IP.<br>
+`Java 21` `Spring Security` `PostgreSQL` `Testcontainers`
 
-## 🛠 Tech Stack
+**[backend-interview-questions-2026](https://github.com/alitalhacoban/backend-interview-questions-2026)**<br>
+337 backend interview questions with explanations, diagrams and code. [Read it online](https://alitalhacoban.github.io/backend-interview-questions-2026/).<br>
+`Java` `Spring Boot` `Kafka` `DBMS` `Design patterns` `Microservices`
 
-### Backend
-<p>
-  <img src="https://img.shields.io/badge/Java-21-007396?logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-3.x-6DB33F?logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-18.x-339933?logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-4.x-000000?logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/gRPC-RPC%20Communication-244c5a?logo=googlecloud&logoColor=white" />
-</p>
+**[web2file](https://github.com/alitalhacoban/web2file)**<br>
+A Chrome extension that saves any web page as SVG, PNG, JPEG or PDF, entirely in the browser. [Chrome Web Store](https://chromewebstore.google.com/detail/nkdapgickhhhbipiinhfnbgpidipmhnj).<br>
+`TypeScript` `Manifest V3`
 
-### Databases & Caching
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white" />
-</p>
+## Tech stack
 
-### DevOps & Tools
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Maven-C71A36?logo=apachemaven&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?logo=swagger&logoColor=black" />
-</p>
+![Java](https://img.shields.io/badge/Java-30363d?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-30363d?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring%20Security-30363d?style=flat-square&logo=springsecurity&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-30363d?style=flat-square&logo=apachekafka&logoColor=white)
+![gRPC](https://img.shields.io/badge/gRPC-30363d?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-30363d?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-30363d?style=flat-square&logo=redis&logoColor=white)
+![Liquibase](https://img.shields.io/badge/Liquibase-30363d?style=flat-square&logo=liquibase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-30363d?style=flat-square&logo=docker&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-30363d?style=flat-square&logo=apachemaven&logoColor=white)
 
-### Languages & Other Tools
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white" />
-</p>
+Also used: TypeScript, Angular, Node.js, Kotlin
 
----
+## Writing
 
-## 📌 What I’m Working On
-
-- Building backend projects with **Spring Boot**
-- Practicing **microservices communication**
-- Exploring **Kafka-based event-driven systems**
-- Learning more about **secure and scalable backend design**
-
----
-
-## 📚 Writing
-
-I enjoy turning technical topics into simple, practical content.
-
-- [Medium Profile](https://medium.com/@alitalhacoban)
-
----
-
-## 🤝 Connect With Me
-
-<p>
-  <a href="mailto:cobanalitalha@gmail.com">📧 Email</a><br/>
-  <a href="https://www.linkedin.com/in/alitalhacoban">💼 LinkedIn</a><br/>
-  <a href="https://github.com/carpodok">💻 GitHub</a><br/>
-  <a href="https://medium.com/@alitalhacoban">📝 Medium</a>
-</p>
-
----
+- [How do you send a push notification to 1 million users without melting your servers?](https://alitalhacoban.medium.com/how-do-you-send-a-push-notification-to-1-million-users-without-melting-your-servers-8120c93e5392)
+- [The Saga Pattern: Managing Distributed Transactions](https://alitalhacoban.medium.com/the-saga-pattern-managing-distributed-transactions-a5a3e7597597)
+- [CAP Theorem: Consistency vs Availability in Distributed Systems](https://alitalhacoban.medium.com/cap-theorem-brewers-theorem-consistency-vs-availability-in-distributed-systems-7b0e93e42b24)
