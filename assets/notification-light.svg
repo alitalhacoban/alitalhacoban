@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 230" role="img" aria-label="API publishes one event per user to Kafka partitions; workers consume them and send rate-limited batches to the push provider">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0969da"/></marker><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#59636e"/></marker></defs>
+<rect width="800" height="230" rx="12" fill="#f6f8fa"/>
+<rect x="40" y="91" width="110" height="48" rx="8" fill="#ffffff" stroke="#c4ccd4" stroke-width="2"/>
+<text x="95.0" y="124.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="25" font-weight="500" fill="#1f2328">API</text>
+<text x="361" y="36" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="23" font-weight="400" fill="#59636e">Kafka partitions</text>
+<path d="M150 115C190 115 200 69 244 69" fill="none" stroke="#0969da" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="252" y="58" width="22" height="22" rx="5" fill="#a8cdf5"/>
+<rect x="280" y="58" width="22" height="22" rx="5" fill="#a8cdf5"/>
+<rect x="308" y="58" width="22" height="22" rx="5" fill="#a8cdf5"/>
+<rect x="336" y="58" width="22" height="22" rx="5" fill="#a8cdf5"/>
+<rect x="364" y="58" width="22" height="22" rx="5" fill="#0969da"/>
+<rect x="392" y="58" width="22" height="22" rx="5" fill="#0969da"/>
+<rect x="420" y="58" width="22" height="22" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
+<rect x="448" y="58" width="22" height="22" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
+<path d="M478 69H512" fill="none" stroke="#0969da" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="516" y="51" width="104" height="36" rx="8" fill="#ffffff" stroke="#c4ccd4" stroke-width="2"/>
+<text x="568.0" y="78.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="25" font-weight="500" fill="#1f2328">Worker</text>
+<path d="M620 69C642 69 640 115 662 115" fill="none" stroke="#0969da" stroke-width="2.5"/>
+<path d="M150 115C190 115 200 115 244 115" fill="none" stroke="#0969da" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="252" y="104" width="22" height="22" rx="5" fill="#a8cdf5"/>
+<rect x="280" y="104" width="22" height="22" rx="5" fill="#a8cdf5"/>
+<rect x="308" y="104" width="22" height="22" rx="5" fill="#a8cdf5"/>
+<rect x="336" y="104" width="22" height="22" rx="5" fill="#0969da"/>
+<rect x="364" y="104" width="22" height="22" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
+<rect x="392" y="104" width="22" height="22" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
+<rect x="420" y="104" width="22" height="22" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
+<rect x="448" y="104" width="22" height="22" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
+<path d="M478 115H512" fill="none" stroke="#0969da" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="516" y="97" width="104" height="36" rx="8" fill="#ffffff" stroke="#c4ccd4" stroke-width="2"/>
+<text x="568.0" y="124.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="25" font-weight="500" fill="#1f2328">Worker</text>
+<path d="M620 115C642 115 640 115 662 115" fill="none" stroke="#0969da" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M150 115C190 115 200 161 244 161" fill="none" stroke="#0969da" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="252" y="150" width="22" height="22" rx="5" fill="#a8cdf5"/>
+<rect x="280" y="150" width="22" height="22" rx="5" fill="#a8cdf5"/>
+<rect x="308" y="150" width="22" height="22" rx="5" fill="#a8cdf5"/>
+<rect x="336" y="150" width="22" height="22" rx="5" fill="#a8cdf5"/>
+<rect x="364" y="150" width="22" height="22" rx="5" fill="#a8cdf5"/>
+<rect x="392" y="150" width="22" height="22" rx="5" fill="#0969da"/>
+<rect x="420" y="150" width="22" height="22" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
+<rect x="448" y="150" width="22" height="22" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
+<path d="M478 161H512" fill="none" stroke="#0969da" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="516" y="143" width="104" height="36" rx="8" fill="#ffffff" stroke="#c4ccd4" stroke-width="2"/>
+<text x="568.0" y="170.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="25" font-weight="500" fill="#1f2328">Worker</text>
+<path d="M620 161C642 161 640 115 662 115" fill="none" stroke="#0969da" stroke-width="2.5"/>
+<rect x="666" y="91" width="110" height="48" rx="8" fill="#ffffff" stroke="#c4ccd4" stroke-width="2"/>
+<text x="721.0" y="124.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="25" font-weight="500" fill="#1f2328">Push</text>
+<text x="400" y="212" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="23" font-weight="400" fill="#59636e">one event per user, sent in rate-limited batches</text>
+</svg>

@@ -5,42 +5,86 @@
 
 ### Backend developer working with Java, Spring Boot and Kafka
 
-I build event-driven microservices and write about how they work. Most recently I was a full stack developer on SGK KATİP, a national social security platform in Türkiye, working on its REST and gRPC services.
+I build event-driven microservices, explore distributed systems patterns through hands-on projects, and write about what I learn.
 
 **Open to backend roles** · [LinkedIn](https://www.linkedin.com/in/alitalhacoban) · [Medium](https://medium.com/@alitalhacoban) · [Email](mailto:cobanalitalha@gmail.com)
 
 ## Selected projects
 
-**[scalable-notification-system](https://github.com/alitalhacoban/scalable-notification-system)**<br>
+### [spring-saga-payment-system](https://github.com/alitalhacoban/spring-saga-payment-system)
+
+What happens when the payment is taken but the order fails? Saga orchestration across four services, with a transactional outbox, idempotency keys, compensation and stuck saga recovery.<br>
+`Java` `Spring Boot` `Kafka` `gRPC` `PostgreSQL`
+
+<a href="https://github.com/alitalhacoban/spring-saga-payment-system">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/saga-dark.svg">
+    <img src="assets/saga-light.svg" alt="Saga flow: an orchestrator drives order, stock, payment and confirm steps, and undoes them in reverse if payment fails" width="100%">
+  </picture>
+</a>
+
+### [scalable-notification-system](https://github.com/alitalhacoban/scalable-notification-system)
+
 How do you push a notification to 1 million users without melting your servers? Kafka decoupling, idempotency, shared rate limiting, retries with a DLQ and delivery tracking.<br>
 `Java` `Spring Boot` `Kafka` `Redis` `PostgreSQL`
 
-**[spring-boot-password-reset](https://github.com/alitalhacoban/spring-boot-password-reset)**<br>
-A small, secure "forgot password" API: hashed single-use tokens, no user enumeration, rate limits per email and per IP.<br>
-`Java 21` `Spring Security` `PostgreSQL` `Testcontainers`
+<a href="https://github.com/alitalhacoban/scalable-notification-system">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/notification-dark.svg">
+    <img src="assets/notification-light.svg" alt="Notification flow: API to Kafka partitions to workers to push provider" width="100%">
+  </picture>
+</a>
 
-**[backend-interview-questions-2026](https://github.com/alitalhacoban/backend-interview-questions-2026)**<br>
-337 backend interview questions with explanations, diagrams and code. [Read it online](https://alitalhacoban.github.io/backend-interview-questions-2026/).<br>
-`Java` `Spring Boot` `Kafka` `DBMS` `Design patterns` `Microservices`
+### [cache-first-url-shortener](https://github.com/alitalhacoban/cache-first-url-shortener)
 
-**[web2file](https://github.com/alitalhacoban/web2file)**<br>
-A Chrome extension that saves any web page as SVG, PNG, JPEG or PDF, entirely in the browser. [Chrome Web Store](https://chromewebstore.google.com/detail/nkdapgickhhhbipiinhfnbgpidipmhnj).<br>
-`TypeScript` `Manifest V3`
+A URL shortener built around Redis: cache-aside with stampede protection, write-behind click analytics, a live leaderboard and token-bucket rate limiting.<br>
+`Java` `Spring Boot` `Redis` `PostgreSQL`
+
+<a href="https://github.com/alitalhacoban/cache-first-url-shortener">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/url-shortener-dark.svg">
+    <img src="assets/url-shortener-light.svg" alt="Redirect flow: Redis on a cache hit, PostgreSQL on a miss, then the cache is refilled" width="100%">
+  </picture>
+</a>
 
 ## Tech stack
 
-![Java](https://img.shields.io/badge/Java-30363d?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-30363d?style=flat-square&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring%20Security-30363d?style=flat-square&logo=springsecurity&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-30363d?style=flat-square&logo=apachekafka&logoColor=white)
-![gRPC](https://img.shields.io/badge/gRPC-30363d?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-30363d?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-30363d?style=flat-square&logo=redis&logoColor=white)
-![Liquibase](https://img.shields.io/badge/Liquibase-30363d?style=flat-square&logo=liquibase&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-30363d?style=flat-square&logo=docker&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-30363d?style=flat-square&logo=apachemaven&logoColor=white)
-
-Also used: TypeScript, Angular, Node.js, Kotlin
+<table>
+  <tr>
+    <td><b>Backend</b></td>
+    <td>
+      <img alt="Java" src="https://img.shields.io/badge/Java-30363d?style=flat-square&logo=openjdk&logoColor=white">
+      <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-30363d?style=flat-square&logo=springboot&logoColor=white">
+      <img alt="Spring Security" src="https://img.shields.io/badge/Spring%20Security-30363d?style=flat-square&logo=springsecurity&logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Messaging</b></td>
+    <td>
+      <img alt="Kafka" src="https://img.shields.io/badge/Kafka-30363d?style=flat-square&logo=apachekafka&logoColor=white">
+      <img alt="gRPC" src="https://img.shields.io/badge/gRPC-30363d?style=flat-square">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Data</b></td>
+    <td>
+      <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-30363d?style=flat-square&logo=postgresql&logoColor=white">
+      <img alt="Redis" src="https://img.shields.io/badge/Redis-30363d?style=flat-square&logo=redis&logoColor=white">
+      <img alt="Liquibase" src="https://img.shields.io/badge/Liquibase-30363d?style=flat-square&logo=liquibase&logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Tooling</b></td>
+    <td>
+      <img alt="Docker" src="https://img.shields.io/badge/Docker-30363d?style=flat-square&logo=docker&logoColor=white">
+      <img alt="Maven" src="https://img.shields.io/badge/Maven-30363d?style=flat-square&logo=apachemaven&logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Also used</b></td>
+    <td>TypeScript, Angular, Node.js, Kotlin</td>
+  </tr>
+</table>
 
 ## Writing
 
