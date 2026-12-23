@@ -60,8 +60,6 @@ A URL shortener built around Redis: cache-aside with stampede protection, write-
   <img src="assets/stack-light.svg" alt="Backend: Java, Spring Boot, Spring Security. Messaging: Kafka, gRPC with Protobuf. Data: PostgreSQL, Redis, Liquibase. Tooling: Docker, Maven." width="100%">
 </picture>
 
-**Also used:** TypeScript, Angular, Node.js, Kotlin
-
 ## Writing
 
 <a href="https://alitalhacoban.medium.com/how-do-you-send-a-push-notification-to-1-million-users-without-melting-your-servers-8120c93e5392">
