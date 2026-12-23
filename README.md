@@ -7,8 +7,6 @@
 
 I build event-driven microservices, explore distributed systems patterns through hands-on projects, and write about what I learn.
 
-**Open to backend roles**
-
 <p>
   <a href="https://www.linkedin.com/in/alitalhacoban"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-linkedin-dark.svg"><img src="assets/contact-linkedin-light.svg" alt="LinkedIn" height="36"></picture></a>
   <a href="https://medium.com/@alitalhacoban"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-medium-dark.svg"><img src="assets/contact-medium-light.svg" alt="Medium" height="36"></picture></a>
@@ -57,8 +55,11 @@ A URL shortener built around Redis: cache-aside with stampede protection, write-
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" alt="Backend: Java, Spring Boot, Spring Security. Messaging: Kafka, gRPC with Protobuf. Data: PostgreSQL, Redis, Liquibase. Tooling: Docker, Maven." width="100%">
+  <img src="assets/stack-light.svg" alt="Backend: Java, Spring Boot, Spring Security. Messaging: Kafka, gRPC with Protobuf. Data: PostgreSQL, Redis, Liquibase. Tooling: Docker, Maven." width="560">
 </picture>
+
+**Architecture & patterns**<br>
+`Microservices` `Event-driven architecture` `Saga` `Transactional outbox` `Idempotency` `RBAC`
 
 ## Writing
 
