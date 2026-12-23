@@ -7,7 +7,13 @@
 
 I build event-driven microservices, explore distributed systems patterns through hands-on projects, and write about what I learn.
 
-**Open to backend roles** · [LinkedIn](https://www.linkedin.com/in/alitalhacoban) · [Medium](https://medium.com/@alitalhacoban) · [Email](mailto:cobanalitalha@gmail.com)
+**Open to backend roles**
+
+<p>
+  <a href="https://www.linkedin.com/in/alitalhacoban"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-linkedin-dark.svg"><img src="assets/contact-linkedin-light.svg" alt="LinkedIn" height="36"></picture></a>
+  <a href="https://medium.com/@alitalhacoban"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-medium-dark.svg"><img src="assets/contact-medium-light.svg" alt="Medium" height="36"></picture></a>
+  <a href="mailto:cobanalitalha@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-email-dark.svg"><img src="assets/contact-email-light.svg" alt="Email" height="36"></picture></a>
+</p>
 
 ## Selected projects
 
@@ -49,45 +55,34 @@ A URL shortener built around Redis: cache-aside with stampede protection, write-
 
 ## Tech stack
 
-<table>
-  <tr>
-    <td><b>Backend</b></td>
-    <td>
-      <img alt="Java" src="https://img.shields.io/badge/Java-30363d?style=flat-square&logo=openjdk&logoColor=white">
-      <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-30363d?style=flat-square&logo=springboot&logoColor=white">
-      <img alt="Spring Security" src="https://img.shields.io/badge/Spring%20Security-30363d?style=flat-square&logo=springsecurity&logoColor=white">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Messaging</b></td>
-    <td>
-      <img alt="Kafka" src="https://img.shields.io/badge/Kafka-30363d?style=flat-square&logo=apachekafka&logoColor=white">
-      <img alt="gRPC" src="https://img.shields.io/badge/gRPC-30363d?style=flat-square">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Data</b></td>
-    <td>
-      <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-30363d?style=flat-square&logo=postgresql&logoColor=white">
-      <img alt="Redis" src="https://img.shields.io/badge/Redis-30363d?style=flat-square&logo=redis&logoColor=white">
-      <img alt="Liquibase" src="https://img.shields.io/badge/Liquibase-30363d?style=flat-square&logo=liquibase&logoColor=white">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Tooling</b></td>
-    <td>
-      <img alt="Docker" src="https://img.shields.io/badge/Docker-30363d?style=flat-square&logo=docker&logoColor=white">
-      <img alt="Maven" src="https://img.shields.io/badge/Maven-30363d?style=flat-square&logo=apachemaven&logoColor=white">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Also used</b></td>
-    <td>TypeScript, Angular, Node.js, Kotlin</td>
-  </tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" alt="Backend: Java, Spring Boot, Spring Security. Messaging: Kafka, gRPC with Protobuf. Data: PostgreSQL, Redis, Liquibase. Tooling: Docker, Maven." width="100%">
+</picture>
+
+**Also used:** TypeScript, Angular, Node.js, Kotlin
 
 ## Writing
 
-- [How do you send a push notification to 1 million users without melting your servers?](https://alitalhacoban.medium.com/how-do-you-send-a-push-notification-to-1-million-users-without-melting-your-servers-8120c93e5392)
-- [The Saga Pattern: Managing Distributed Transactions](https://alitalhacoban.medium.com/the-saga-pattern-managing-distributed-transactions-a5a3e7597597)
-- [CAP Theorem: Consistency vs Availability in Distributed Systems](https://alitalhacoban.medium.com/cap-theorem-brewers-theorem-consistency-vs-availability-in-distributed-systems-7b0e93e42b24)
+<a href="https://alitalhacoban.medium.com/how-do-you-send-a-push-notification-to-1-million-users-without-melting-your-servers-8120c93e5392">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/writing-push-dark.svg">
+    <img src="assets/writing-push-light.svg" alt="How Do You Send a Push Notification to 1 Million Users Without Melting Your Servers?" width="100%">
+  </picture>
+</a>
+
+<a href="https://alitalhacoban.medium.com/the-saga-pattern-managing-distributed-transactions-a5a3e7597597">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/writing-saga-dark.svg">
+    <img src="assets/writing-saga-light.svg" alt="The Saga Pattern: Managing Distributed Transactions" width="100%">
+  </picture>
+</a>
+
+<a href="https://alitalhacoban.medium.com/cap-theorem-brewers-theorem-consistency-vs-availability-in-distributed-systems-7b0e93e42b24">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/writing-cap-dark.svg">
+    <img src="assets/writing-cap-light.svg" alt="CAP Theorem: Consistency vs Availability in Distributed Systems" width="100%">
+  </picture>
+</a>
+
+[More on Medium](https://medium.com/@alitalhacoban)
