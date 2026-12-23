@@ -15,15 +15,15 @@ I build event-driven microservices, explore distributed systems patterns through
 
 ## Selected projects
 
-### [spring-saga-payment-system](https://github.com/alitalhacoban/spring-saga-payment-system)
+### [order-fulfillment-saga](https://github.com/alitalhacoban/order-fulfillment-saga)
 
-What happens when the payment is taken but the order fails? Saga orchestration across four services, with a transactional outbox, idempotency keys, compensation and stuck saga recovery.<br>
-`Java` `Spring Boot` `Kafka` `gRPC` `PostgreSQL`
+How do you keep an order consistent when stock, payment and shipping live in different services? Saga orchestration with compensation, outbox and inbox patterns, timeouts and dead letter topics, behind an API gateway with JWT.<br>
+`Java` `Spring Boot` `Kafka` `gRPC` `PostgreSQL` `Keycloak`
 
-<a href="https://github.com/alitalhacoban/spring-saga-payment-system">
+<a href="https://github.com/alitalhacoban/order-fulfillment-saga">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/saga-dark.svg">
-    <img src="assets/saga-light.svg" alt="Saga flow: an orchestrator drives order, stock, payment and confirm steps, and undoes them in reverse if payment fails" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/order-fulfillment-dark.svg">
+    <img src="assets/order-fulfillment-light.svg" alt="Order flow: an orchestrator runs stock, payment and shipping steps, then notifies the customer; if shipping fails, payment is refunded and stock is released" width="100%">
   </picture>
 </a>
 
