@@ -3,7 +3,7 @@
   <img src="assets/header-light.svg" alt="Ali Talha Çoban" width="100%">
 </picture>
 
-### Backend developer working with Java, Spring Boot and Kafka
+### Backend developer working with Java, Spring Boot, PostgreSQL and Kafka
 
 I build event-driven microservices, explore distributed systems patterns through hands-on projects, and write about what I learn.
 
