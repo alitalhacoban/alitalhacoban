@@ -1,9 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-minimal-dark.svg">
-  <img src="assets/header-minimal-light.svg" alt="Ali Talha Çoban" width="100%">
+  <img src="assets/header-minimal-light.svg" alt="Ali Talha Çoban — Backend Developer: Java, Spring Boot, PostgreSQL, Kafka" width="100%">
 </picture>
-
-### Backend developer working with Java, Spring Boot, PostgreSQL and Kafka
 
 I build event-driven microservices, explore distributed systems patterns through hands-on projects, and write about what I learn.
 

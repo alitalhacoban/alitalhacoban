@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 128" width="900" height="128" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 154" width="900" height="154" role="img" aria-labelledby="title desc">
   <title id="title">Ali Talha Çoban</title>
-  <desc id="desc">Backend Developer. A single light pulse moves smoothly along a quiet line.</desc>
+  <desc id="desc">Backend Developer: Java, Spring Boot, PostgreSQL and Kafka. A single light pulse moves smoothly along a quiet line.</desc>
   <defs>
     <linearGradient id="glint">
       <stop offset="0" stop-color="#99f6e4" stop-opacity="0"/>
       <stop offset=".5" stop-color="#99f6e4"/>
       <stop offset="1" stop-color="#99f6e4" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="line"><rect x="32" y="103" width="836" height="3" rx="1.5"/></clipPath>
+    <clipPath id="line"><rect x="32" y="129" width="836" height="3" rx="1.5"/></clipPath>
   </defs>
   <style>
     text {font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}
@@ -15,9 +15,10 @@
     .glint {transform:translateX(-150px);animation:sweep 6s linear infinite}
     @media (prefers-reduced-motion:reduce) {.glint {animation:none;opacity:0}}
   </style>
-  <rect x=".5" y=".5" width="899" height="127" rx="13" fill="#0d1623" stroke="#34485c"/>
+  <rect x=".5" y=".5" width="899" height="153" rx="13" fill="#0d1623" stroke="#34485c"/>
   <text x="32" y="54" fill="#e8f1fa" font-size="36" font-weight="700" letter-spacing="-.6">Ali Talha Çoban</text>
   <text x="34" y="79" fill="#5eead4" font-size="13" font-weight="600" letter-spacing="2">BACKEND DEVELOPER</text>
-  <rect x="32" y="103" width="836" height="2" rx="1" fill="#20394a"/>
-  <g clip-path="url(#line)"><rect class="glint" x="32" y="103" width="150" height="3" rx="1.5" fill="url(#glint)" opacity=".8"/></g>
+  <text x="34" y="105" fill="#9fb2c7" font-size="15" font-weight="400">Java · Spring Boot · PostgreSQL · Kafka</text>
+  <rect x="32" y="129" width="836" height="2" rx="1" fill="#20394a"/>
+  <g clip-path="url(#line)"><rect class="glint" x="32" y="129" width="150" height="3" rx="1.5" fill="url(#glint)" opacity=".8"/></g>
 </svg>
