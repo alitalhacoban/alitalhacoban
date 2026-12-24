@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 154" width="900" height="154" role="img" aria-labelledby="title desc">
+  <title id="title">Ali Talha Çoban</title>
+  <desc id="desc">Backend Developer working with Java, Spring Boot, Kafka and PostgreSQL. A restrained moving accent line.</desc>
+  <defs>
+    <linearGradient id="glint">
+      <stop offset="0" stop-color="#14b8a6" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#14b8a6"/>
+      <stop offset="1" stop-color="#14b8a6" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="line"><rect x="32" y="129" width="836" height="3" rx="1.5"/></clipPath>
+  </defs>
+  <style>
+    text {font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}
+    @keyframes sweep {0%,100% {transform:translateX(-150px);opacity:0} 8% {opacity:1} 72% {transform:translateX(850px);opacity:1} 78% {transform:translateX(850px);opacity:0}}
+    .glint {animation:sweep 8s linear infinite}
+    @media (prefers-reduced-motion:reduce) {.glint {animation:none;opacity:0}}
+  </style>
+  <rect x=".5" y=".5" width="899" height="153" rx="13" fill="#f7fafc" stroke="#b9cbd8"/>
+  <text x="32" y="54" fill="#14273a" font-size="36" font-weight="700" letter-spacing="-.6">Ali Talha Çoban</text>
+  <text x="34" y="79" fill="#087f75" font-size="13" font-weight="600" letter-spacing="2">BACKEND DEVELOPER</text>
+  <text x="34" y="105" fill="#506779" font-size="15" font-weight="400">Java  ·  Spring Boot  ·  Kafka  ·  PostgreSQL</text>
+  <rect x="32" y="129" width="836" height="2" rx="1" fill="#dce7ee"/>
+  <rect x="32" y="129" width="70" height="2" rx="1" fill="#087f75" opacity=".7"/>
+  <g clip-path="url(#line)"><rect class="glint" x="32" y="129" width="150" height="3" rx="1.5" fill="url(#glint)" opacity=".8"/></g>
+</svg>
