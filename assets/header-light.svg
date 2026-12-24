@@ -1,71 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 30 1200 160" role="img" aria-label="Ali Talha Çoban">
-<style>
-@keyframes fly{from{opacity:0}}
-@keyframes done{0%{opacity:0;fill:#0969da}25%,55%{opacity:1;fill:#0969da}}
-.f{animation:fly .5s ease-out backwards}
-.d{animation:done 1.8s ease-out backwards}
-@media (prefers-reduced-motion:reduce){.f,.d{animation:none}}
-</style>
-<text x="2" y="132" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="76" font-weight="600" letter-spacing="-1.5" fill="#1f2328">Ali Talha Çoban</text>
-<rect x="745" y="51" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect class="d" style="animation-delay:0.30s" x="744" y="50" width="30" height="30" rx="6" fill="#a8cdf5"/>
-<rect x="783" y="51" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect class="d" style="animation-delay:0.60s" x="782" y="50" width="30" height="30" rx="6" fill="#a8cdf5"/>
-<rect x="821" y="51" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect class="d" style="animation-delay:0.90s" x="820" y="50" width="30" height="30" rx="6" fill="#a8cdf5"/>
-<rect x="859" y="51" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect class="d" style="animation-delay:1.20s" x="858" y="50" width="30" height="30" rx="6" fill="#a8cdf5"/>
-<rect x="897" y="51" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect class="d" style="animation-delay:1.50s" x="896" y="50" width="30" height="30" rx="6" fill="#a8cdf5"/>
-<rect x="935" y="51" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect class="d" style="animation-delay:1.80s" x="934" y="50" width="30" height="30" rx="6" fill="#a8cdf5"/>
-<rect x="973" y="51" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect class="d" style="animation-delay:2.10s" x="972" y="50" width="30" height="30" rx="6" fill="#a8cdf5"/>
-<rect x="1011" y="51" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect class="f" style="animation-delay:2.40s" x="1010" y="50" width="30" height="30" rx="6" fill="#0969da"/>
-<rect x="1049" y="51" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect class="f" style="animation-delay:2.70s" x="1048" y="50" width="30" height="30" rx="6" fill="#0969da"/>
-<rect x="1087" y="51" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect x="1125" y="51" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect x="1163" y="51" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect x="745" y="95" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect class="d" style="animation-delay:0.42s" x="744" y="94" width="30" height="30" rx="6" fill="#a8cdf5"/>
-<rect x="783" y="95" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect class="d" style="animation-delay:0.72s" x="782" y="94" width="30" height="30" rx="6" fill="#a8cdf5"/>
-<rect x="821" y="95" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect class="d" style="animation-delay:1.02s" x="820" y="94" width="30" height="30" rx="6" fill="#a8cdf5"/>
-<rect x="859" y="95" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect class="d" style="animation-delay:1.32s" x="858" y="94" width="30" height="30" rx="6" fill="#a8cdf5"/>
-<rect x="897" y="95" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect class="f" style="animation-delay:1.62s" x="896" y="94" width="30" height="30" rx="6" fill="#0969da"/>
-<rect x="935" y="95" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect class="f" style="animation-delay:1.92s" x="934" y="94" width="30" height="30" rx="6" fill="#0969da"/>
-<rect x="973" y="95" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect class="f" style="animation-delay:2.22s" x="972" y="94" width="30" height="30" rx="6" fill="#0969da"/>
-<rect x="1011" y="95" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect x="1049" y="95" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect x="1087" y="95" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect x="1125" y="95" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect x="1163" y="95" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect x="745" y="139" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect class="d" style="animation-delay:0.54s" x="744" y="138" width="30" height="30" rx="6" fill="#a8cdf5"/>
-<rect x="783" y="139" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect class="d" style="animation-delay:0.84s" x="782" y="138" width="30" height="30" rx="6" fill="#a8cdf5"/>
-<rect x="821" y="139" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect class="d" style="animation-delay:1.14s" x="820" y="138" width="30" height="30" rx="6" fill="#a8cdf5"/>
-<rect x="859" y="139" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect class="d" style="animation-delay:1.44s" x="858" y="138" width="30" height="30" rx="6" fill="#a8cdf5"/>
-<rect x="897" y="139" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect class="d" style="animation-delay:1.74s" x="896" y="138" width="30" height="30" rx="6" fill="#a8cdf5"/>
-<rect x="935" y="139" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect class="d" style="animation-delay:2.04s" x="934" y="138" width="30" height="30" rx="6" fill="#a8cdf5"/>
-<rect x="973" y="139" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect class="d" style="animation-delay:2.34s" x="972" y="138" width="30" height="30" rx="6" fill="#a8cdf5"/>
-<rect x="1011" y="139" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect class="d" style="animation-delay:2.64s" x="1010" y="138" width="30" height="30" rx="6" fill="#a8cdf5"/>
-<rect x="1049" y="139" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect class="f" style="animation-delay:2.94s" x="1048" y="138" width="30" height="30" rx="6" fill="#0969da"/>
-<rect x="1087" y="139" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect x="1125" y="139" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-<rect x="1163" y="139" width="28" height="28" rx="5" fill="none" stroke="#c4ccd4" stroke-width="2"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 180" width="900" height="180" role="img" aria-labelledby="title desc">
+<title id="title">Ali Talha Çoban</title><desc id="desc">Backend developer. Animated circuit paths inspired by event-driven systems.</desc>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#dce7ee"/></pattern>
+<linearGradient id="head" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7fafc"/><stop offset="1" stop-color="#e4f2f3"/></linearGradient>
+</defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif} .mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace} @keyframes beam{to{stroke-dashoffset:-150}} .beam{animation:beam 2.4s linear infinite;stroke-dashoffset:0} .rev{animation-direction:reverse} 
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="899" height="179" rx="15" fill="#f7fafc" stroke="#b9cbd8" stroke-width="1"/>
+<rect x="1" y="1" width="898" height="178" rx="15" fill="url(#grid)" opacity=".48"/>
+<rect x="1" y="1" width="898" height="178" rx="15" fill="url(#head)" stroke="#b9cbd8" stroke-width="1"/><path d="M 460 10 H 550 Q 575 10 575 35 V 95 Q 575 120 600 120 H 876" fill="none" stroke="#b9cbd8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M 460 10 H 550 Q 575 10 575 35 V 95 Q 575 120 600 120 H 876" fill="none" stroke="#087f75" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" class="beam" style="animation-delay:0.0s" stroke-dasharray="10 65"/><path d="M 482 20 H 575 Q 600 20 600 43 V 102 Q 600 127 625 127 H 876" fill="none" stroke="#b9cbd8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M 482 20 H 575 Q 600 20 600 43 V 102 Q 600 127 625 127 H 876" fill="none" stroke="#1768bb" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" class="beam" style="animation-delay:-0.47s" stroke-dasharray="10 65"/><path d="M 504 30 H 600 Q 625 30 625 51 V 109 Q 625 134 650 134 H 876" fill="none" stroke="#b9cbd8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M 504 30 H 600 Q 625 30 625 51 V 109 Q 625 134 650 134 H 876" fill="none" stroke="#087f75" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" class="beam" style="animation-delay:-0.94s" stroke-dasharray="10 65"/><path d="M 526 40 H 625 Q 650 40 650 59 V 116 Q 650 141 675 141 H 876" fill="none" stroke="#b9cbd8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M 526 40 H 625 Q 650 40 650 59 V 116 Q 650 141 675 141 H 876" fill="none" stroke="#1768bb" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" class="beam" style="animation-delay:-1.41s" stroke-dasharray="10 65"/><path d="M 548 50 H 650 Q 675 50 675 67 V 123 Q 675 148 700 148 H 876" fill="none" stroke="#b9cbd8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M 548 50 H 650 Q 675 50 675 67 V 123 Q 675 148 700 148 H 876" fill="none" stroke="#087f75" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" class="beam" style="animation-delay:-1.88s" stroke-dasharray="10 65"/><path d="M 570 60 H 675 Q 700 60 700 75 V 130 Q 700 155 725 155 H 876" fill="none" stroke="#b9cbd8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M 570 60 H 675 Q 700 60 700 75 V 130 Q 700 155 725 155 H 876" fill="none" stroke="#1768bb" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" class="beam" style="animation-delay:-2.3499999999999996s" stroke-dasharray="10 65"/><text x="34" y="64" font-size="40" fill="#14273a" font-weight="750" text-anchor="start" >Ali Talha Çoban</text><text x="36" y="92" font-size="15" fill="#087f75" font-weight="650" text-anchor="start" letter-spacing="2.6">BACKEND DEVELOPER</text><text x="36" y="121" font-size="15" fill="#506779" font-weight="400" text-anchor="start" >Java  •  Spring Boot  •  Kafka  •  PostgreSQL</text><text x="36" y="148" font-size="13" fill="#506779" font-weight="400" text-anchor="start" >Event-driven systems &amp; distributed architecture</text><circle cx="752" cy="34" r="3" fill="#087f75"/><circle cx="820" cy="120" r="3" fill="#087f75"/><circle cx="874" cy="155" r="3" fill="#087f75"/></svg>

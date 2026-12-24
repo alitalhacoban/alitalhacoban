@@ -17,25 +17,25 @@ I build event-driven microservices, explore distributed systems patterns through
 
 ### [order-fulfillment-saga](https://github.com/alitalhacoban/order-fulfillment-saga)
 
-How do you keep an order consistent when stock, payment and shipping live in different services? Saga orchestration with compensation, outbox and inbox patterns, timeouts and dead letter topics, behind an API gateway with JWT.<br>
+How do you keep an order consistent when stock, payment and shipping live in different services? Kafka-driven Saga orchestration with reverse-order compensation, transactional outbox, inbox deduplication, timeouts and dead letter topics, behind a JWT-secured API gateway.<br>
 `Java` `Spring Boot` `Kafka` `gRPC` `PostgreSQL` `Keycloak`
 
 <a href="https://github.com/alitalhacoban/order-fulfillment-saga">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/order-fulfillment-dark.svg">
-    <img src="assets/order-fulfillment-light.svg" alt="Order flow: an orchestrator runs stock, payment and shipping steps, then notifies the customer; if shipping fails, payment is refunded and stock is released" width="100%">
+    <img src="assets/order-fulfillment-light.svg" alt="Saga orchestration: successful orders become CONFIRMED and record a confirmation notification; shipping failure triggers refund and stock release before CANCELLED" width="100%">
   </picture>
 </a>
 
 ### [scalable-notification-system](https://github.com/alitalhacoban/scalable-notification-system)
 
-How do you push a notification to 1 million users without melting your servers? Kafka decoupling, idempotency, shared rate limiting, retries with a DLQ and delivery tracking.<br>
+How do you push a notification to 1 million users without melting your servers? A runnable learning sandbox with Kafka partitioning, idempotency, shared Redis rate limiting, batch sends to a mock provider, retries, DLQ and delivery tracking.<br>
 `Java` `Spring Boot` `Kafka` `Redis` `PostgreSQL`
 
 <a href="https://github.com/alitalhacoban/scalable-notification-system">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/notification-dark.svg">
-    <img src="assets/notification-light.svg" alt="Notification flow: API to Kafka partitions to workers to push provider" width="100%">
+    <img src="assets/notification-light.svg" alt="Notification flow: API to Kafka partitions, parallel worker consumers, shared Redis rate limit, mock push provider and delivery tracking" width="100%">
   </picture>
 </a>
 
@@ -47,7 +47,7 @@ A URL shortener built around Redis: cache-aside with stampede protection, write-
 <a href="https://github.com/alitalhacoban/cache-first-url-shortener">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/url-shortener-dark.svg">
-    <img src="assets/url-shortener-light.svg" alt="Redirect flow: Redis on a cache hit, PostgreSQL on a miss, then the cache is refilled" width="100%">
+    <img src="assets/url-shortener-light.svg" alt="Redirect flow: Redis on a hit; distributed lock, PostgreSQL and cache refill on a miss; asynchronous Redis click analytics" width="100%">
   </picture>
 </a>
 
